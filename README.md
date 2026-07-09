@@ -79,17 +79,6 @@ Sales-Analytics-Dashboard/
 ![alt text](Dashboard_1.png)
 ![alt text](Dashboard_2.png)
 
-Example:
-
-```
-Images/dashboard.png
-```
-
-After uploading the image, replace the text above with:
-
-```markdown
-![Dashboard](Images/dashboard.png)
-```
 
 ---
 
